@@ -7,8 +7,8 @@
   "author": "JavaScript Mastery <javascriptmastery00@gmail.com>",
   "license": "UNLICENSED",
   "scripts": {
-    "start": "node init && sanity start",
-    "build": "node init && sanity build"
+    "start": "sanity start",
+    "build": "sanity build"
   },
   "keywords": [
     "sanity"
