@@ -27,5 +27,8 @@
     "react-dom": "^17.0",
     "styled-components": "^5.2.0"
   },
-  "devDependencies": {}
+  "devDependencies": {},
+  "resolutions": {
+    "domutils": "4.1.0"
+  }
 }
